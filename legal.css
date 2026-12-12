@@ -1,0 +1,19 @@
+.legal-top{border-bottom:1px solid var(--line)}
+.legal-top-in{display:flex;justify-content:space-between;align-items:center;min-height:72px}
+.legal-brand{font-weight:600;font-stretch:72%;font-size:26px;color:var(--ink);text-decoration:none}
+.legal-back{color:var(--ink-2);font-size:16px}
+.legal{max-width:720px;padding:56px 0 80px}
+.legal h1{font-weight:600;font-stretch:72%;font-size:clamp(40px,6vw,64px);line-height:1;letter-spacing:-.01em;margin:0}
+.legal-date{font:400 14px var(--mono);color:var(--ink-2);margin:16px 0 40px}
+.legal h2{font-weight:600;font-stretch:80%;font-size:26px;margin:40px 0 12px;line-height:1.15}
+.legal p,.legal li{color:var(--ink);max-width:68ch}
+.legal ul{padding-left:22px}.legal li{margin:6px 0}
+.legal a{color:var(--blue);text-underline-offset:3px}
+mark.todo{background:#ffe9a8;color:var(--ink);padding:0 4px}
+.foot-links{display:flex;gap:18px;flex-wrap:wrap}
+.foot-links a{color:var(--ink-2);text-underline-offset:3px}
+.foot-links a:hover{color:var(--ink)}
+.foot .foot-links{display:flex!important}
+.legal p{margin:0 0 14px}
+.legal .legal-date{margin:16px 0 40px}
+.foot .foot-links a{display:inline!important}
